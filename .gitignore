@@ -1,52 +1,26 @@
-# Dependencies
+# Node / JS
 node_modules/
-/.pnp
-.pnp.js
-
-# Testing
-/coverage
-
-# Next.js
-/.next/
-/out/
-
-# Production
-/build
-
-# Misc
-.DS_Store
-*.tsbuildinfo
-next-env.d.ts
-
-# Debug logs
 npm-debug.log*
 yarn-debug.log*
 yarn-error.log*
+.pnpm-debug.log*
+package-lock.json
 
-# Local env files
-.env*.local
+# Builds / Next.js / Vite
+.next/
+out/
+dist/
+.build/
+.cache/
+
+# Env & secrets
 .env
+.env.*
+!.env.example
 
-# Vercel
-.vercel
-
-# IDE
+# OS / Editor
+.DS_Store
+Thumbs.db
 .vscode/
 .idea/
-*.swp
-*.swo
-
-# OS
-Thumbs.db
-
-# Uploads (keep structure but ignore content)
-public/uploads/**
-!public/uploads/.gitkeep
-
-# Logs
-*.log
-logs/
-
-# Temporary files
-*.tmp
-*.temp
+*.local
